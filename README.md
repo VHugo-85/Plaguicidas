@@ -34,7 +34,7 @@ Este estudio utilizó una **metodología sencilla y sin precedentes** para evalu
 
 ## 👥 Colaboradores
 
-- **Ing. Ariadna Rebecca Sanchez Arias** - Ingeniera en Sanidad Vegetal (Colaboradora)
+- **Ing. Ariadna Rebecca Sanchez Arias** - Ingeniera en Sanidad Vegetal (Co-autora)
 - **VHugo-85** - Investigador/Analista de datos
 
 ## 📊 Contenido del Repositorio
@@ -101,11 +101,8 @@ Los resultados y gráficos se guardarán en la carpeta `results/`
 
 ## 🔑 Resultados Clave
 
-[Aquí irán los hallazgos principales de la investigación]
-
 - Plaguicidas identificados en zonas productoras de repollo
 - Porcentaje de incumplimiento del período de carencia (PHI)
-- Residuos detectados en muestras post-cosecha
 - Recomendaciones de política pública para prevenir contaminación
 
 ## 📖 Citación
@@ -124,7 +121,7 @@ Si utilizas este trabajo en tu investigación, por favor citalo como:
 
 ## 📄 Licencia
 
-[Especificar la licencia del proyecto]
+# MIT
 
 ## 🤝 Contribuciones
 
@@ -157,8 +154,6 @@ Este repositorio contiene datos y análisis relacionados con la seguridad alimen
 - [RStudio](https://www.rstudio.com/)
 - [Tidyverse](https://www.tidyverse.org/)
 - [data_to_viz - Visualización de datos con R](https://github.com/holtzy/data_to_viz)
-- [FAO - Plaguicidas](https://www.fao.org/documents/search/es?query=plaguicidas)
-- [Seguridad Alimentaria - Naciones Unidas](https://www.un.org/es/food-systems-summit)
 
 ---
 
